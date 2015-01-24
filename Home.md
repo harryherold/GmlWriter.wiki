@@ -15,4 +15,7 @@ g.writeEdge(2,4);
 g.writeEdge(3,4);
 ```
 If you want to visualize the graph you can use yEd:
+
+***
+
 ![](https://github.com/harryherold/GmlWriter/blob/master/example-output/test.jpg)
