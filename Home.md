@@ -1,2 +1,2 @@
 Welcome to the GmlWriter wiki!
-![](example-output/test.jpg)
+![](https://github.com/harryherold/GmlWriter/blob/master/example-output/test.jpg)
